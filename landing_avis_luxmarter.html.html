@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Votre avis compte | LUXMARTER</title>
+  <meta name="description" content="Questionnaire rapide, avis Google, et brume supplémentaire offerte sur votre prochain achat." />
+  <style>
+    :root{--bg:#f8f6f3;--panel:#fff;--ink:#2b2b2b;--soft:#e8e2da;--accent:#5b4636;--blue:#4285f4;--muted:#6f6f6f;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px}
+    .card{width:100%;max-width:900px;background:var(--panel);border-radius:16px;box-shadow:0 14px 32px rgba(0,0,0,.08);overflow:hidden;text-align:center}
+    .brand{letter-spacing:.28em;text-transform:uppercase;font-weight:800;color:#000;padding:20px 0;font-size:22px}
+    .hero{display:block;width:100%;height:auto}
+    .inner{padding:22px;text-align:left}
+    .intro{text-align:center;color:var(--muted);font-size:18px;margin:8px 0 14px}
+    h2{color:var(--accent);margin:12px 0 6px;font-size:22px;text-align:center}
+    label{display:block;margin-top:14px;font-weight:700}
+    input,select,textarea{width:100%;padding:12px 14px;margin-top:6px;border:1px solid #d9d4cc;border-radius:10px;background:#fff;outline:none}
+    textarea{min-height:90px;resize:vertical}
+    input:focus,select:focus,textarea:focus{border-color:#c9bfb3;box-shadow:0 0 0 4px rgba(124,96,75,.12)}
+    .google{background:#f2f4ff;border:1px solid #dfe5ff;border-radius:12px;padding:16px;text-align:center;margin:18px 0}
+    .google a{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:700}
+    .cta{margin-top:18px;background:var(--accent);color:#fff;border:0;padding:13px 18px;border-radius:12px;font-weight:800;cursor:pointer;width:100%;box-shadow:0 10px 22px rgba(91,70,54,.25);transition:.15s transform}
+    .cta:hover{transform:translateY(-1px)}
+    .note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1 class="brand">LUXMARTER</h1>
+
+    <!-- Image locale (même dossier) ou remplace par une URL -->
+    <img class="hero" src="bijoux__artisanaux__faits__main_Luxmarter_600x600.webp" alt="Bijoux artisanaux faits main - LUXMARTER" />
+
+    <div class="inner">
+      <p class="intro">
+        Votre retour nous aide à continuer de proposer des créations <strong>artisanales</strong>, <strong>éthiques</strong> et <strong>écoresponsables</strong>. Merci 🙏
+      </p>
+
+      <!-- Formspree intégré : envoi direct, sans JS -->
+      <form id="avisForm" action="https://formspree.io/f/xanbvgde" method="POST" novalidate>
+        <h2>Questionnaire rapide</h2>
+
+        <label>1. Quel produit avez-vous acheté sur notre site ?</label>
+        <input type="text" name="produit" placeholder="Ex. Brume parfumée / Bracelet..." required />
+
+        <label>2. À quelle fréquence utilisez-vous ce produit ?</label>
+        <select name="frequence" required>
+          <option value="">Sélectionnez</option>
+          <option>Tous les jours</option>
+          <option>Plusieurs fois par semaine</option>
+          <option>Occasionnellement</option>
+        </select>
+
+        <label>3. Êtes-vous satisfait(e) de la qualité du produit ?</label>
+        <select name="satisfaction" required>
+          <option value="">Sélectionnez</option>
+          <option>Très satisfait(e)</option>
+          <option>Satisfait(e)</option>
+          <option>Peu satisfait(e)</option>
+        </select>
+
+        <label>4. Le produit répond-il à vos attentes ?</label>
+        <select name="attentes" required>
+          <option value="">Sélectionnez</option>
+          <option>Oui totalement</option>
+          <option>Partiellement</option>
+          <option>Non</option>
+        </select>
+
+        <label>5. Recommanderiez-vous ce produit à un proche ?</label>
+        <select name="recommandation" required>
+          <option value="">Sélectionnez</option>
+          <option>Oui</option>
+          <option>Peut-être</option>
+          <option>Non</option>
+        </select>
+
+        <label>Commentaires (facultatif)</label>
+        <textarea name="commentaires" placeholder="Dites-nous ce que vous avez apprécié."></textarea>
+
+        <div class="google">
+          <strong>Un petit geste qui nous aide énormément ❤️</strong>
+          <p style="margin:8px 0 0">
+            Laisser un avis ne prend qu’une minute, mais nous permet de continuer à sélectionner
+            des produits <em>artisanaux, éthiques et écoresponsables</em>.
+          </p>
+          <a href="https://share.google/oPzr9bq7Ma7wEmqS1" target="_blank" rel="noopener">⭐ Laisser un avis Google</a>
+        </div>
+
+        <h2>Vos coordonnées</h2>
+        <label>Nom et prénom</label>
+        <input type="text" name="nom" required />
+
+        <label>Région</label>
+        <input type="text" name="region" required />
+
+        <label>Âge</label>
+        <input type="number" name="age" min="10" max="110" required />
+
+        <label>Email</label>
+        <input type="email" name="email" required />
+
+        <!-- Champs utiles Formspree -->
+        <input type="hidden" name="_subject" value="Retour client Luxmarter" />
+        <!-- Répondre à l'adresse saisie par l'utilisateur -->
+        <input type="hidden" name="_replyto" value="" />
+        <!-- Anti-bot (honeypot) -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <button type="submit" class="cta">Envoyer mes réponses</button>
+        <p class="note">🎁 Une <strong>brume supplémentaire</strong> vous sera offerte lors de votre prochain achat.</p>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Remplit _replyto avec l'email saisi pour que Formspree mette le "Répondre à"
+    const form = document.getElementById('avisForm');
+    form.addEventListener('submit', () => {
+      const emailInput = form.querySelector('input[name="email"]');
+      const replyTo = form.querySelector('input[name="_replyto"]');
+      if (emailInput && replyTo) replyTo.value = emailInput.value || '';
+    });
+  </script>
+</body>
+</html>
